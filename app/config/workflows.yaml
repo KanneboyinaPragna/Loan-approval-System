@@ -1,0 +1,18 @@
+loan_approval:
+  stages:
+    - validate_input
+    - kyc_check
+    - credit_check
+    - decision
+
+credit_card_application:
+  stages:
+    - validate_input
+    - kyc_check
+    - decision
+
+account_opening:
+  stages:
+    - validate_input
+    - kyc_check
+    - decision

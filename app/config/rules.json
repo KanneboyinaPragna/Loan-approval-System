@@ -1,0 +1,16 @@
+{
+  "loan_approval": [
+    {
+      "condition": "credit_score > 700",
+      "action": "approve"
+    },
+    {
+      "condition": "credit_score >= 600",
+      "action": "manual_review"
+    },
+    {
+      "condition": "credit_score < 600",
+      "action": "reject"
+    }
+  ]
+}
